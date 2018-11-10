@@ -1,3 +1,3 @@
 Welcome to the cubosphere-code wiki!
 
-Sadly, it's empty for now. But you can help by porting editor manual here.
+This wiki is in WIP stage, filling by cddepppp256. Current task is to re-write editor manual in markdown to make support easier.
