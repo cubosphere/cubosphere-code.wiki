@@ -1,4 +1,4 @@
-Editor manual's table of contents:
+Editor manual table of contents:
 
 1. [[Introduction]]
 2. [[Basics]]
