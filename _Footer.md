@@ -1,1 +1,1 @@
-[Report issue](https://github.com/cubosphere/cubosphere-code/issues) if something is wrong, missing or outdated.
+[Report issue](https://github.com/cubosphere/cubosphere-code/issues/new) if something is wrong, missing or outdated.
