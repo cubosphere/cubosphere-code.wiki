@@ -20,6 +20,6 @@ When you have created some interesting levels, which are inventive and challengi
 * Open issue with them attached/linked to online drive (as `zip`/`rar`/`tar`-archive)
 * Look at project structure and make pull request (don't forget to rename levels)
 
-We will take a look at your work and see, if we can insert your levels into the game's main episode. However, since we have already over 300 levels, it is not always manageable to include your levels; but simply give a try and send your work to us. We are pleased with all kind of user contribution.
+We will take a look at your work and see if we can insert your levels into the game's main episode. However, since we have already over 300 levels, it is not always manageable to include your levels. Simply give a try and send your work to us. We are pleased with all kind of user contribution (even if it is not manageable).
 
 _We'll think about creating second episode if enough levels will be sent, but nothing is for sure now…_
