@@ -68,13 +68,13 @@ Transition time between both phases. The block is solid during this time.
 
 ### Phase
 
-A foating point number between `0` and `1` dening the current state, when the level starts (cf. [elevator one](#phase)).
+A floating point number between `0` and `1` dening (?) the current state when the level starts (cf. [elevator one](#phase)).
 
 # Spikes
 
 ### Phase
 
-A foating point number between 0 and 1 dening the current state when the level starts (cf. [elevator one](#phase)).
+A floating point number between 0 and 1 dening (?) the current state when the level starts (cf. [elevator one](#phase)).
 
 ### Speed
 
@@ -82,7 +82,7 @@ Determines the speed and frequency of the spikes.
 
 # Special Spikes
 
-These spikes are like the normal spike tile, but the
+These spikes are like the normal spike tile, but the <!-- What? -->
 
 ### Pattern 
 
@@ -140,15 +140,15 @@ An integer between 1 and 5 determining the number of contacts with this block, u
 
 ### StartActive
 
-Is it possible, to use the teleporter when starting the level? Or must we find a switch to activate the teleporter before?
+Is it possible to use the teleporter when starting the level? Or must we find a switch to activate the teleporter before?
 
 ### Color
 
-The color has two meanings for teleporters. On the one hand it determines which switches can be used to activate and deactivate the Teleporter. One the other hand, the color also constrains the possible target Teleporters, as they have to have the same color, too.
+The color has two meanings for teleporters. On one hand it determines which switches can be used to activate and deactivate the Teleporter. On the other hand the color also constrains the possible target Teleporters, as they have to have the same color too.
 
 ### DestSide 
 
-When the ball rolls over an active Teleporter,  _Cubosphere_ have to find the destination of the teleport. This is done by the following procedure:
+When the ball rolls over an active Teleporter,  _Cubosphere_ has to find the destination of the teleport. This is done by the following procedure:
 
 1) A list of all active and same-colored Teleporters is created. The order of this list can be checked by selecting the compatible Tele- porter sides in the editor and sorting it by the shown side IDs.
 2) Now, the game have to choose one of these target Teleporters. This is, where the DestSide variable comes into play. Beginning with the list position of the starting Teleporter (indexed by `DestSide = 0`), DestSide states the offset of the target Teleporter in the list. Therefore, the next Teleporter is indexed by `DestSide = 1` whereas the previous is accessed by `DestSide = −1`.
