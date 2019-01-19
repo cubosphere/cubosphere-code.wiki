@@ -15,27 +15,27 @@ The speed of the elevator.
 
 ### Phase
 
-The Phase determines, at which position the elevator is initialized when the level starts. 0 means central between both turnaround points, whereas `0.25` and `0.75` sets the initial position into one of the the turnaround points. `0.5` is also centralized, but starting in the oppo- site direction as if Phase is set to `0`. However, you can specify any oating point number to adjust the starting point of the elevator even more freely.
+The Phase determines the position of the elevator when it is initialized and when the level starts. 0 means central between both turnaround points, whereas `0.25` and `0.75` sets the initial position into one of the the turnaround points. `0.5` is also centralized, but starting in the opposite direction as if Phase is set to `0`. However, you can specify any floating point number to adjust the starting point of the elevator even more freely.
 
 _Something pretty unclear for me._
 
 ### Direction
 
-If Direction is set to `0` , the elevator will move left and right. Whereas `1` causes an up-down movement, `2` stands for a motion into the front-back direction. However, as you know the game, absolute directions are quite senseless in  _Cubosphere_.
+If Direction is set to `0`, the elevator will move left and right. Whereas `1` causes an up-down movement, `2` stands for a motion into the front-back direction. However, as you know the game, absolute directions are quite senseless in  _Cubosphere_.
 
 ### DelayTime
 
-The Delay Time determines, how long the elevator stops in the turnaround points. You can also set it to any number below zero to change the linear stop-motion movement of the elevator into a sinusoidal motion (like a harmonic oscillator).
+The Delay Time determines how long the elevator stops in the turnaround points. You can also set it to any number below zero to change the linear stop-motion movement of the elevator into a sinusoidal motion (like a harmonic oscillator).
 
 # Exit
 
 ### Next Level
 
-When you complete the level, the next level specied by the contents of this variable is loaded (no file extension needed). Please make sure, that the next level exists, because otherwise  _Cubosphere_ might crash. There is a special value `win` for the Next Level variable. By setting Next Level to `win` a score screen is showed instead of loading a next level.
+When you complete the level, the next level specied (?) by the contents of this variable is loaded (no file extension needed). Please make sure that the next level exists; otherwise _Cubosphere_ might crash. There is a special value `win` for the Next Level variable. By setting Next Level to `win` a score screen is showed instead of loading a next level.
 
 # Laser
 
-When building lasers, you must ensure, that the laser hits another block. Although it is not necessary, that the block hit by the laser is also a laser tile, we recommend it for a proper design. The level editor changes simultaneously the variables on both sides connected by the laser.
+When building lasers, you must ensure that the laser hits another block. Although it is not necessary that the block hit by the laser is also a laser tile, we recommend it for a proper design. The level editor changes simultaneously the variables on both sides connected by the laser.
 
 ### Start Active
 
@@ -50,6 +50,7 @@ Just choose one of the colors. You can toggle the lasers by rolling over a switc
 ### Rotation
 
 A number between `0` and `3` to rotate the arrow indicating the only allowed direction.
+<!-- `0` means rotate by `?` degrees. Please explain. -->
 
 # Blinking Block
 
