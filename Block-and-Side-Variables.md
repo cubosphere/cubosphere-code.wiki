@@ -1,4 +1,4 @@
-In section [Setting Side properties](Controls#setting-side-properties) is explained, how to access the side/block-variables menu. In the following lines we give insight into the purpose of every single variable of special blocks.
+In section [Setting Side properties](Controls#setting-side-properties), it is explained how to access the side/block-variables menu. In the following lines we give insight into the purpose of every single variable of special blocks.
 
 # Elevator
 The Elevator is the only block in game which is able to move around. Therefore it has quite a lot of variables to congure the elevator. If you want to build an elevator platform consisting of more than one block, please make sure, that all blocks belonging to the same elevator unit have the same values in all variables. Furthermore, make sure, that between elevators and static blocks is always the distance of one block of free space.
