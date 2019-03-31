@@ -4,7 +4,7 @@ Pressing **↑** or **↓** will move the camera forward and backward. Move it t
 
 # Cursor Movement
 
-All editing processes are be done by the cursor. It is a box frame you can move through the level. Use the **W**, **S**, **D**, **A**, **E**, and **Q** keys to move it.
+All editing processes are done using the cursor. It is a box frame you can move through the level. Use the **W**, **S**, **D**, **A**, **E**, and **Q** keys to move it.
 
 Remember that the direction of these movements are static and will not rotate with the camera. So the cursor movement may be inverted or flipped if you look from another direction. Once you have blocks inside the level you can set the cursor on a block by targeting it with the cross-hair in the middle of the screen using your mouse and clicking the left mouse button.
 
