@@ -1,6 +1,6 @@
-Welcome to the _Cubosphere_ wiki!
+Welcome to the Cubosphere wiki!
 
-Currently there is editor manual ported without any major changes/updates from original one. However, it still require fixing language a lot and some updates probably too.
+Currently this is just the editor manual ported without any major changes/updates from the original. It still needs to be fixed and updated.
 
 Editor manual table of contents:
 
