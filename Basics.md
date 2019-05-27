@@ -14,9 +14,9 @@ If you have created an user level, it will be stored after saving in the followi
 * Linux: `∼/.cubosphere/default/levels`
 * MacOS: N/A
 
-If you want to share your levels with your friends, you can copy levels from this directory into the same of another computer. All level files have the extension `.ldef`. Furthermore, each time you save a level, a JPEG-image is created, too. The picture is only needed for the preview picture in the load level menu and it not necessarily needs to be supplied with the `.ldef`.
+If you want to share your levels with your friends, you can copy levels from this directory into the same directory of another computer. All _Cubosphere_ level files have the extension `.ldef`. A `.jpeg` file is created each time you save a level, but you don't need it to share it with your friends. (The picture is only needed for the preview picture in the _Load Level_ menu and is **NOT** needed to load the `.ldef`.)
 
-You might also find a file called `_selection.ldef` inside the aforementioned folder. It is just a temporary file, so you can ignore it.
+You might also find a file called `_selection.ldef` inside the aforementioned folder. It's a temporary file, so you can just ignore it.
 
 # Contribute to _Cubosphere_ with your levels
 
