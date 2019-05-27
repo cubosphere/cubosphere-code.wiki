@@ -1,6 +1,10 @@
 # Starting the Editor
 
-Once you are in the main menu of _Cubosphere_ you can choose the menu entry _Level Editor_. Afterwards you will have to choose if you want to create a new level or load an existing user-made level.
+Once in the main menu of _Cubosphere_, you can access the level editor by clicking 'Level Editor'. 
+
+## Initial Menu
+
+Once you are in the main menu, you can create a new level or load an existing user-made level.
 
 # Where are my custom levels stored?
 
